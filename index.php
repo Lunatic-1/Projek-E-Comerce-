@@ -514,15 +514,7 @@
                         </div>
                       </div>
                       <!-- /.col -->
-                      <div class="col-md-3 col-6">
-                        <div class="text-center border-end">
-                          <span class="text-success">
-                            <i class="bi bi-caret-up-fill"></i> 20%
-                          </span>
-                          <h5 class="fw-bold mb-0">$24,813.53</h5>
-                          <span class="text-uppercase">TOTAL PROFIT</span>
-                        </div>
-                      </div>
+                     
                       <!-- /.col -->
                       <div class="col-md-3 col-6">
                         <div class="text-center">
@@ -1142,7 +1134,7 @@
                     <!--end::Row-->
                   </div>
                   <!-- /.card-body -->
-                   
+
                   <!-- /.footer -->
                 </div>
                 <!-- /.card -->
